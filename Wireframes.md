@@ -3,4 +3,5 @@
 
 
 # Profile Page
-![image](https://github.com/kdoan93/ShiftTalkers/assets/131625868/da5698fa-0192-46b7-b1f1-8eceb6f1c7ee)
+![image](https://github.com/kdoan93/ShiftTalkers/assets/131625868/97ce8266-af01-49f6-8ac7-a5b3f6511660)
+
