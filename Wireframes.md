@@ -1,5 +1,5 @@
 # Landing Page
-![image](https://github.com/kdoan93/ShiftTalkers/assets/131625868/9bcf0657-6d3f-4a66-98fa-a351097c8ed9)
+![image](https://github.com/kdoan93/ShiftTalkers/assets/131625868/df67823d-2ffd-430e-a52a-e26519e7e169)
 
 
 # Profile Page
