@@ -22,10 +22,8 @@
 - Logged in users can follow other users
 - Logged in users can view all users following and followers
 
-# Add GIFs/Videos to Posts/Comments (Bonus Feature)
-- Users can view GIFs/Videos in Posts/Comments
-- Logged in users can post GIFs/Videos in Posts/Comments
-- Logged in users can update GIFs/Videos posted
-- Users can delete their GIF/Video posts/comments
+# Theme customization (Bonus Feature)
+- Any user can use dark mode theme
+- Logged in users can customize their page theme
 
 
