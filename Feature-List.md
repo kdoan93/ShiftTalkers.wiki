@@ -15,14 +15,16 @@
 - Logged in user can leave a like
 - User can remove their like from a post/comment
 
-# Searches (4th Feature)
+# Future Features to be Implemented!
+
+## Searches (4th Feature)
 - Users can search posts/comments/Users
 
-# Follow (Bonus Feature)
+## Follow (Bonus Feature)
 - Logged in users can follow other users
 - Logged in users can view all users following and followers
 
-# Theme customization (Bonus Feature)
+## Theme customization (Bonus Feature)
 - Any user can use dark mode theme
 - Logged in users can customize their page theme
 
